@@ -1,9 +1,9 @@
 TOC
 
-* [config/secrets.yml](#config/secrets.yml)
-* [config/role_map.yml](#config/role_map.yml)
+* [Secrets](#Secrets)
+* [Role Map](.#Role-Map)
 
-## config/secrets.yml
+## Secrets
 
 For the dev environment, you'll need to create a ```config/secrets.yml``` file in order to run your application. This file will be added to the ```.gitignore```. Here is an example below:
 
@@ -33,7 +33,7 @@ production:
 
 Replace ```<%= ENV["DEV_SECRET_KEY_BASE"] %>``` with your own generated secret key before starting your application.
 
-## config/role_map.yml
+## Role Map
 
 For the dev environment, you'll need to create a ```config/role_map.yml``` file to get access to the administrative functions. This role map will be added to the ```.gitignore```, so you may need to create your own. This file is useful for setting up the admin users.  See the example below:
 
