@@ -1,3 +1,8 @@
+TOC
+
+* [config/secrets.yml](#config/secrets.yml)
+* [config/role_map.yml](#config/role_map.yml)
+
 ## config/secrets.yml
 
 For the dev environment, you'll need to create a ```config/secrets.yml``` file in order to run your application. This file will be added to the ```.gitignore```. Here is an example below:
