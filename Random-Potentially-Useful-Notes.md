@@ -1,7 +1,7 @@
 TOC
 
-* [Secrets](#Secrets)
-* [Role Map](.#Role-Map)
+* [Secrets](.#secrets)
+* [Role Map](.#role-map)
 
 ## Secrets
 
