@@ -1,3 +1,19 @@
+## ENV parameters
+
+The code currently expects some ENV parameters to be set prior to starting the application. The following snippet shows a few of them.  Feel free to create your own script. 
+
+```
+#!/usr/bin/env bash
+
+export ADMIN_MAILER_ADMIN_EMAIL='please.change.me@example.org'
+export ADMIN_MAILER_LOGIN_URL='http://example.org/login'
+export ADMIN_MAILER_DEFAULT_FROM='no-reply@datacollaboratory.org'
+export ACTION_MAILER_DEFAULT_FROM='no-reply@datacollaboratory.org'
+export MAILBOXER_DEFAULT_FROM='no-reply@datacollaboratory.org'
+export DEVISE_MAILER_SENDER='please.change.me@example.org'
+export HYRAX_CONTACT_EMAIL='please.change.me@example.org'
+```
+
 ## config/secrets.yml
 
 For the dev environment, you'll need to create a ```config/secrets.yml``` file in order to run your application. This file will be added to the ```.gitignore```. Here is an example below:
@@ -26,7 +42,7 @@ production:
   secret_key_base: <%= ENV["SECRET_KEY_BASE"] %>
 ```
 
-Replace ```<%= ENV["DEV_SECRET_KEY_BASE"] %>``` with your own generated secret key before starting your application.
+Replace ```<%= ENV["DEV_SECRET_KEY_BASE"] %>``` with your own generated secret key before starting your application or make sure it's set in your environment.
 
 ## config/role_map.yml
 
