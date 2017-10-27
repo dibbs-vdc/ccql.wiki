@@ -3,3 +3,5 @@ One enhancement made to the vanilla Hyrax application is the addition of a ``Vdc
 TODO: Flesh out more.
 
 https://groups.google.com/forum/#!topic/samvera-tech/TZj8HN7Rkd4
+
+https://github.com/dibbs-vdc/ccql/blob/ba11c94b2f15c27f395da10757a3d656ae7a5b7b/app/models/vdc/person.rb
