@@ -3,13 +3,17 @@ The ``ccql`` application is a Hyrax-based application. This page is meant to be 
 ## What version of Hyrax are we using?
 When we first started, Hyrax was on version 1.0.0.rc1. We've since upgraded to Hyrax 1.0.4. (We hope to upgrade to 2.0.0 soon.) 
 
-## Useful links regarding Hyrax:
+## Useful links regarding Hyrax and ActiveFedora:
 * The Hyrax Developer Knowledge Base - http://samvera.github.io
+* The Hyrax Ruby Gem Github repository - https://github.com/samvera/hyrax
+* The ActiveFedora Ruby Gem Github repository - https://github.com/samvera/active_fedora
 
 ## General differences between ccql and a vanilla Hyrax-based application
-* Added a registration process
-* Added a new Vdc::Person, which inherits from ``ActiveFedora::Base``
+* Added a registration process - https://github.com/dibbs-vdc/ccql/wiki/Devise-Modifications
+* Added the ability to store Person information in Fedora for each of the registered users
 * Generated a new work (``Vdc::Resource``), which has been mostly customized following the Hyrax documentation here: http://samvera.github.io/customize-metadata-generate-work-type.html
-* Collections (aka 'Projects)
+* Customized Collections (aka 'Projects) - https://github.com/dibbs-vdc/ccql/wiki/Customizing-Collections-(AKA-Projects)
 
 ## Some relevant topics
+* Overriding Hyrax Gem Functionality - https://github.com/dibbs-vdc/ccql/wiki/Overriding-Hyrax-Gem-Functionality-(Ruby-objects-and-Javascript)
+* Tips for customizing Solr Indexing and Search - https://github.com/dibbs-vdc/ccql/wiki/Customizing-Solr-Indexing-and-Search
