@@ -10,7 +10,7 @@ When we first started, Hyrax was on version 1.0.0.rc1. We've since upgraded to H
 
 ## General differences between ccql and a vanilla Hyrax-based application
 * Added a registration process - https://github.com/dibbs-vdc/ccql/wiki/Devise-Modifications
-* Added the ability to store Person information in Fedora for each of the registered users - https://github.com/dibbs-vdc/ccql/wiki/Vdc::Person-Objects
+* Added the ability to store Person information in Fedora for each of the registered users - https://github.com/dibbs-vdc/ccql/wiki/Storing-Person-Information-via-Vdc::Person-Objects
 * Generated a new work (``Vdc::Resource``) - https://github.com/dibbs-vdc/ccql/wiki/Vdc::Resource-Objects
 * Customized Collections (aka 'Projects) - https://github.com/dibbs-vdc/ccql/wiki/Customizing-Collections-(AKA-Projects)
 
