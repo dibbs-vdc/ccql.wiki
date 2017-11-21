@@ -6,16 +6,16 @@ For more documentation specific to this project, ask Ron Jantz or Grace Agnew fo
 When we first started, Hyrax was on version 1.0.0.rc1. We've since upgraded to Hyrax 1.0.4. (We hope to upgrade to 2.0.0 soon.) 
 
 ## Useful links regarding Hyrax and ActiveFedora:
-* The Hyrax Developer Knowledge Base - http://samvera.github.io
-* The Hyrax Ruby Gem Github repository - https://github.com/samvera/hyrax
-* The ActiveFedora Ruby Gem Github repository - https://github.com/samvera/active_fedora
+* [Hyrax Developer Knowledge Base](http://samvera.github.io)
+* [Hyrax Ruby Gem Github repository](https://github.com/samvera/hyrax)
+* [ActiveFedora Ruby Gem Github repository](https://github.com/samvera/active_fedora)
 
 ## General differences between ccql and a vanilla Hyrax-based application
-* Added a registration process - https://github.com/dibbs-vdc/ccql/wiki/Devise-Modifications
-* Added the ability to store Person information in Fedora for each of the registered users - https://github.com/dibbs-vdc/ccql/wiki/Storing-Person-Information-via-Vdc::Person-Objects
-* Generated a new work (``Vdc::Resource``) - https://github.com/dibbs-vdc/ccql/wiki/Vdc::Resource-Objects
-* Customized Collections (aka 'Projects) - https://github.com/dibbs-vdc/ccql/wiki/Customizing-Collections-(AKA-Projects)
+* Added a registration process - [Devise Modifications](https://github.com/dibbs-vdc/ccql/wiki/Devise-Modifications)
+* Added the ability to [store Person information in Fedora](https://github.com/dibbs-vdc/ccql/wiki/Storing-Person-Information-via-Vdc::Person-Objects) for each of the registered users
+* Generated a new work - [Vdc::Resource Objects](https://github.com/dibbs-vdc/ccql/wiki/Vdc::Resource-Objects)
+* [Customized Collections (aka Projects)](https://github.com/dibbs-vdc/ccql/wiki/Customizing-Collections-(AKA-Projects))
 
 ## Some relevant topics
-* Overriding Hyrax Gem Functionality - https://github.com/dibbs-vdc/ccql/wiki/Overriding-Hyrax-Gem-Functionality-(Ruby-objects-and-Javascript)
-* Tips for customizing Solr Indexing and Search - https://github.com/dibbs-vdc/ccql/wiki/Customizing-Solr-Indexing-and-Search
+* [Overriding Hyrax Gem Functionality](https://github.com/dibbs-vdc/ccql/wiki/Overriding-Hyrax-Gem-Functionality-(Ruby-objects-and-Javascript))
+* [Tips for customizing Solr Indexing and Search](https://github.com/dibbs-vdc/ccql/wiki/Customizing-Solr-Indexing-and-Search)
