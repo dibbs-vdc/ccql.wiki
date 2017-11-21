@@ -5,7 +5,7 @@ Based off of: https://github.com/dibbs-vdc/ccql/tree/v0.2
 Steps for adding basic discovery of your properties are described here:
 http://samvera.github.io/customize-metadata-discovery.html
 
-## One step further: Indexing and Searching for ``Vdc::Person``
+## One step further - Indexing and Searching for ``Vdc::Person``
 
 In a vanilla Hyrax application, the default ``creator`` of either a work or collection is plain text, and that creator field is indexed in Solr. In our customized application for the VDC, we wanted our work ``Vdc::Resource`` to contain a property that points to a ``Vdc::Person`` object, so that searches for certain Person properties would yield hits on related works.  For our purposes, just modifying the Solr document model and catalog controller wasn't enough.
 
