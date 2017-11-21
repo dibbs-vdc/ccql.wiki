@@ -1,5 +1,7 @@
 The ``ccql`` application is a Hyrax-based application. This page is meant to be a starting point for understanding where ``ccql`` differs from a vanilla Hyrax-based application.
 
+For more documentation specific to this project, ask Ron Jantz or Grace Agnew for access on [Sakai](https://sakai.rutgers.edu/portal).
+
 ## What version of Hyrax are we using?
 When we first started, Hyrax was on version 1.0.0.rc1. We've since upgraded to Hyrax 1.0.4. (We hope to upgrade to 2.0.0 soon.) 
 
