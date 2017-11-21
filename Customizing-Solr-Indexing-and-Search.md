@@ -1,6 +1,6 @@
 Based off of: https://github.com/dibbs-vdc/ccql/tree/v0.2
 
-## General Information on How to Customize Metadata for Discovery
+## How to Configure for Discovery in General
 
 http://samvera.github.io/customize-metadata-discovery.html
 
