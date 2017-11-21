@@ -111,11 +111,20 @@ http://localhost:8983/solr/hydra-development/select?fq=has_model_ssim:%22Vdc::Pe
    end
    ```
 
-2. Override the ``Hyrax::CatalogSearchBuilder``. (You may have already done this when getting this working for a work.)
+2. Override the ``Hyrax::CatalogSearchBuilder``. (See above. You may have already done this when getting this working for a work.)
 
-3. Update ``app/models/solr_document.rb`` and ``app/controllers/catalog_controller.rb``. (You may have already done this when getting this working for a work.)
+3. Update ``app/models/solr_document.rb`` and ``app/controllers/catalog_controller.rb``. (See above. You may have already done this when getting this working for a work.)
 
 4. Update``config/application.rb`` to make the override classes prepend the original Hyrax versions.
+
+   ```
+    # Overrides
+    config.to_prepare do
+      # ...
+      Hyrax::CollectionIndexer.prepend Hyrax::Vdc::CollectionIndexerOverride
+      # ...
+    end
+   ```
 
 Related Issues:
 https://github.com/dibbs-vdc/ccql/issues/37
