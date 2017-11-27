@@ -41,4 +41,5 @@
 
 * :title already exists as core metadata (default is multiple, which needs to be turned off in the form) http://samvera.github.io/customize-metadata-model.html#core-metadata The pre-existing title must exist, but we'll create an additional :vdc_title mapped to a different predicate in post-processing.
 * :description (for abstract) already exists as basic metadata (default is multiple) However, I'm deleting it in favor of :abstract with our own predicate http://samvera.github.io/customize-metadata-model.html#basic-metadata
-  * :date_created (for creationDate) already exists as basic metadata http://samvera.github.io/customize-metadata-model.html#basic-metadata
+* :date_created (for creationDate) already exists as basic metadata http://samvera.github.io/customize-metadata-model.html#basic-metadata
+* Why are some of these stored_searchable and/or facetable? The stored_searchable properties are for those that I thought might be searchable.  The facetable is for those properties that I may want to use for a faceted search. The metadata spreadsheet on Sakai has been updated since my initial implementation to hold information about what should be indexed in Solr. So, this should be revisited and revised based on that spreadsheet eventually.  We need to discuss further about which should be faceted fields, if any.
