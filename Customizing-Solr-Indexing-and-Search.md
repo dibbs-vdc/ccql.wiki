@@ -1,5 +1,7 @@
 Based off of: https://github.com/dibbs-vdc/ccql/tree/v0.2
 
+TODO: Try to look over and incorporate ideas from this related thread -- https://mail.google.com/mail/u/1/#inbox/160048222064a76a
+
 ## How to Configure for Discovery in General
 
 Steps for adding basic discovery of your properties are described here:
