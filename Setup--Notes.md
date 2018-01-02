@@ -12,6 +12,7 @@ export ACTION_MAILER_DEFAULT_FROM='no-reply@datacollaboratory.org'
 export MAILBOXER_DEFAULT_FROM='no-reply@datacollaboratory.org'
 export DEVISE_MAILER_SENDER='please.change.me@example.org'
 export HYRAX_CONTACT_EMAIL='please.change.me@example.org'
+export REDIS_DEV_HOST='https://example.org'
 ```
 
 ## config/secrets.yml
