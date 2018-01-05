@@ -20,6 +20,12 @@ Start the rails application in Test mode
 $ RAILS_ENV=test rails server
 ```
 
+Load Fixtures in Test DB
+
+```
+$ bundle exec rake db:fixtures:load RAILS_ENV=test                                                                                                                        
+```
+
 Run rspec
 
 ```
