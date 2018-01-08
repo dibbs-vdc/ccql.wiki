@@ -2,7 +2,7 @@
 
 With [Hyrax 2.0.0](https://github.com/samvera/hyrax/releases/tag/v2.0.0), `prepend` has highlighted as the method of choice for overriding controller behavior.  (In the past, controllers 'behaviors' were included as concerns.) For the VDC application as of the migration to Hyrax 2.0.0, see the `config/application.rb` to see which gem classes are overridden: https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/config/application.rb#L27-L40
 
-## Javascript
+## Javascript Modifications
 * https://groups.google.com/forum/#!topic/samvera-tech/aPejbbxBkFc
 
 ## Solr Indexing Modifications
