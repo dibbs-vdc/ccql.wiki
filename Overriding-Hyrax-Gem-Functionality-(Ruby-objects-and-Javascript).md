@@ -1,5 +1,14 @@
-Placeholder for now. Content will be based on the following issues and samvera-tech topics.
+## Using Prepend to Override Gem Classes
 
-* https://github.com/dibbs-vdc/ccql/issues/37
-* https://groups.google.com/forum/#!topic/samvera-tech/vTfea2JO3A8
+With [Hyrax 2.0.0](https://github.com/samvera/hyrax/releases/tag/v2.0.0), `prepend` has highlighted as the method of choice for overriding controller behavior.  (In the past, controllers 'behaviors' were included as concerns.) For the VDC application as of the migration to Hyrax 2.0.0, see the `config/application.rb` to see which gem classes are overridden: https://github.com/dibbs-vdc/ccql/blob/master/config/application.rb#L27-L40
+
+## Javascript
 * https://groups.google.com/forum/#!topic/samvera-tech/aPejbbxBkFc
+
+## Solr Indexing Modifications
+* https://github.com/dibbs-vdc/ccql/issues/37
+
+## Collection/Project Modifications
+* https://groups.google.com/forum/#!topic/samvera-tech/vTfea2JO3A8
+
+
