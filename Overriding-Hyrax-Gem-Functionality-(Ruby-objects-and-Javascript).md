@@ -11,3 +11,5 @@ With [Hyrax 2.0.0](https://github.com/samvera/hyrax/releases/tag/v2.0.0), `prepe
 ## Collection/Project Modifications
 * https://groups.google.com/forum/#!topic/samvera-tech/vTfea2JO3A8
 
+## Changing routes
+* https://groups.google.com/forum/#!topic/samvera-tech/GdcuuksA43c
