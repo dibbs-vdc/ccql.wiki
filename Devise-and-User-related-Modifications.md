@@ -1,3 +1,5 @@
+This page documents the Devise and User-related modifications compared to vanilla Hyrax 2.0.0. See the related page on [Storing Person Information](https://github.com/dibbs-vdc/ccql/wiki/Storing-Person-Information-via-Vdc::Person-Objects) for additional information.
+
 ## Model Modifications
 
 I augmented the model based off the Devise wiki in order to require admin approval before users could log in.
