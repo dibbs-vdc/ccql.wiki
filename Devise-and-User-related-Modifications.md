@@ -47,7 +47,31 @@ Finally, this controller was created more for educational purposes, and it shoul
 
 ## Views
 
-[TODO: Flesh out more]
+### Registration for Non-admin Users
 
-* https://github.com/dibbs-vdc/ccql/blob/v0.2/app/views/devise/registrations/new.html.erb
-  * https://github.com/dibbs-vdc/ccql/blob/v0.2/app/views/application/_registration_form.html.erb
+The Devise registration was modified for this application.  There are now more input fields. If shibboleth authentication was successful, then the user does not have to enter and re-enter a separate password.
+
+Related Views
+* https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/views/devise/registrations/new.html.erb
+  * https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/views/application/_registration_form.html.erb
+
+### Admin 
+
+The Admin side bar was modified to add the following two options under the 'TASKS' section:
+
+* Manage Registered Users
+  
+  For each approved user in the VDC, the admin can view the profile, update registration, and sync the person information in Fedora with the user information stored in the DB.
+  * Related Views: https://github.com/dibbs-vdc/ccql/tree/feature/59/hyrax-2-migration/app/views/hyrax/admin/users
+
+* Approve Pending Users
+
+  The admin can view and approve newly registered users.
+  * Related Views: https://github.com/dibbs-vdc/ccql/tree/feature/59/hyrax-2-migration/app/views/hyrax/admin/vdc/pending_registrations
+
+### People
+
+  The Admin can view Fedora information directly using these views, but only in the development environment.
+  * Related Views: https://github.com/dibbs-vdc/ccql/tree/feature/59/hyrax-2-migration/app/views/hyrax/admin/vdc/people
+
+  
