@@ -1,6 +1,6 @@
-Hyrax uses content negotiation to provide different formats for their works, giving users the choice of microdata .ttl, .json, and .jsonld.
+Hyrax uses content negotiation to provide different formats for their works, giving users the choice of microdata, .ttl, .json, and .jsonld.
 
-Example link to a work, where `1eea5c0a-4fdd-4a2b-9e43-5786c925ded8` can be replaced with a different work id, and microdata is embedded in the source
+Example link to a work, where `1eea5c0a-4fdd-4a2b-9e43-5786c925ded8` can be replaced with a different work id and microdata is embedded in the source
 
 ```
 http://localhost:3000/concern/vdc/resources/1eea5c0a-4fdd-4a2b-9e43-5786c925ded8?locale=en
