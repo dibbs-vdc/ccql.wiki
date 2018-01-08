@@ -21,3 +21,4 @@ When we first started, Hyrax was on version 1.0.0.rc1. We're currently using Hyr
 * [Tips for customizing Solr Indexing and Search](https://github.com/dibbs-vdc/ccql/wiki/Customizing-Solr-Indexing-and-Search)
 * [Content-negation for works (.ttl, .json, .jsonld)](https://github.com/dibbs-vdc/ccql/wiki/Content-Negotiation-for-Works-(.ttl,-.jsonld,-.json))
 * [Setting Up Your Testing Environment](https://github.com/dibbs-vdc/ccql/wiki/Testing-Environment)
+* [Rake Tasks for Massaging Fedora Data](https://github.com/dibbs-vdc/ccql/wiki/Rake-Tasks-for-Massaging-Fedora-Data)
