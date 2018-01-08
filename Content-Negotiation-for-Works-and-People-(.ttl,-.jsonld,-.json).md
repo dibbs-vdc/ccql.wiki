@@ -28,7 +28,7 @@ Hyrax uses content negotiation to provide different formats for their works, giv
 
 ## Person
 
-Content negotiation was implemented in a crude manner for Users/People as well. 
+Content negotiation was implemented in a crude manner for Users/People as well, but only for `.ttl` and `.jsonld`.
 
 * Example link to a User profile (sync'ed to a Fedora Person object)
 
