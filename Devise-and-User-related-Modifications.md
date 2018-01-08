@@ -26,24 +26,24 @@ I used a slightly modified version of Chuck's work to create an Omniauth Callbac
 ### Non-admin User Controller Functionality
 
 I turned off some non-admin user functionality compared to the vanilla Hyrax for this application. Non-admin users can still view users, but they are not allowed to edit/update. Also, I added some basic content negotiation for users, but the .ttl and .jsonld versions are generated after finding the user directly from Hyrax, which is not as ideal as accessing via Solr.
-* https://github.com/dibbs-vdc/ccql/blob/v0.2/app/controllers/hyrax/users_controller.rb
+* https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/controllers/hyrax/users_controller.rb
 
 ### Admin User Controller Functionality
 
 I added some admin-level functionality for modifying user information. Admin users can update/edit, but cannot create a new user. 
 
-* https://github.com/dibbs-vdc/ccql/blob/v0.2/app/controllers/hyrax/admin/users_controller.rb
+* https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/controllers/hyrax/admin/users_controller.rb
 
 ### Pending Registrations Controller
 
 I added a separate controller specifically for allowing approving pending registrations.
 
-* Controller: https://github.com/dibbs-vdc/ccql/blob/v0.2/app/controllers/hyrax/admin/vdc/pending_registrations_controller.rb
+* Controller: https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/controllers/hyrax/admin/vdc/pending_registrations_controller.rb
 
 ### People Controller
 
 Finally, this controller was created more for educational purposes, and it shouldn't be in use outside of development.  This one is for controlling the Person data within Fedora.  The Person data is mapped to 
-* https://github.com/dibbs-vdc/ccql/blob/v0.2/app/controllers/hyrax/admin/vdc/people_controller.rb
+* https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/controllers/hyrax/admin/vdc/people_controller.rb
 
 ## Views
 
