@@ -1,8 +1,9 @@
-Placeholder for now. TODO: Flesh out.
-
 Model
 
-* https://github.com/dibbs-vdc/ccql/blob/v0.2/app/models/user.rb
+* I augmented the model based off the Devise wiki in order to require admin approval before users could log in.
+  * The work was based on this Devise wiki page: https://github.com/plataformatec/devise/wiki/How-To:-Require-admin-to-activate-account-before-sign_in
+  * Modified Model: https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/app/models/user.rb#L46-L58
+  * DB schema migration: https://github.com/dibbs-vdc/ccql/blob/feature/59/hyrax-2-migration/db/migrate/20170721132123_add_approved_to_user.rb
 
 Controllers
 
@@ -17,4 +18,3 @@ Views
 
 * https://github.com/dibbs-vdc/ccql/blob/v0.2/app/views/devise/registrations/new.html.erb
   * https://github.com/dibbs-vdc/ccql/blob/v0.2/app/views/application/_registration_form.html.erb
-
