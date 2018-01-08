@@ -3,7 +3,7 @@ The ``ccql`` application is a Hyrax-based application. This page is meant to be 
 For more documentation specific to this project, ask Ron Jantz or Grace Agnew for access on [Sakai](https://sakai.rutgers.edu/portal).
 
 ## What version of Hyrax are we using?
-When we first started, Hyrax was on version 1.0.0.rc1. We've since upgraded to Hyrax 1.0.4. (We hope to upgrade to 2.0.0 soon.) 
+When we first started, Hyrax was on version 1.0.0.rc1. We're currently using Hyrax 2.0.0.
 
 ## Useful links regarding Hyrax and ActiveFedora:
 * [Hyrax Developer Knowledge Base](http://samvera.github.io)
