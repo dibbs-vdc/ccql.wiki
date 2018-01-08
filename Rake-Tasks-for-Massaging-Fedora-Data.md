@@ -1,0 +1,4 @@
+During development of this prototype, I needed to make minor modifications to the tweak the Fedora data in order for the application to work properly.  I'm listing them here as simple Rake Task examples.
+
+* Set `vdc_license` to `'https://opendatacommons.org/licenses/by/1-0/'`, and change `license` to be empty for all `Vdc::Resource` works: https://github.com/dibbs-vdc/ccql/blob/master/lib/tasks/vdc_license_migration_helper.rake
+* Set `creation_date` from `date_created` for vdc resources and collections, and change date_created to be empty: https://github.com/dibbs-vdc/ccql/blob/master/lib/tasks/creation_date_migration_helper.rake
