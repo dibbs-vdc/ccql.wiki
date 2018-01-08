@@ -11,7 +11,7 @@ When we first started, Hyrax was on version 1.0.0.rc1. We're currently using Hyr
 * [ActiveFedora Ruby Gem Github repository](https://github.com/samvera/active_fedora)
 
 ## General differences between ccql and a vanilla Hyrax-based application
-* Added a registration process - [Devise Modifications](https://github.com/dibbs-vdc/ccql/wiki/Devise-Modifications)
+* Added a registration process - [Devise and User-related Modifications](https://github.com/dibbs-vdc/ccql/wiki/Devise-and-User-related-Modifications)
 * Added the ability to [store Person information in Fedora](https://github.com/dibbs-vdc/ccql/wiki/Storing-Person-Information-via-Vdc::Person-Objects) for each of the registered users
 * Generated a new work - [Vdc::Resource Objects](https://github.com/dibbs-vdc/ccql/wiki/Vdc::Resource-Objects)
 * [Customized Collections (aka Projects)](https://github.com/dibbs-vdc/ccql/wiki/Customizing-Collections-(AKA-Projects))
