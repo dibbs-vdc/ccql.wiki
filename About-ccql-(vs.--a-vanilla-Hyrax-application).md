@@ -19,4 +19,4 @@ When we first started, Hyrax was on version 1.0.0.rc1. We're currently using Hyr
 ## Some relevant topics
 * [Overriding Hyrax Gem Functionality](https://github.com/dibbs-vdc/ccql/wiki/Overriding-Hyrax-Gem-Functionality-(Ruby-objects-and-Javascript))
 * [Tips for customizing Solr Indexing and Search](https://github.com/dibbs-vdc/ccql/wiki/Customizing-Solr-Indexing-and-Search)
-* TODO: Explain existing content-negation for works (.ttl, .json, .jsonld)
+* [Content-negation for works (.ttl, .json, .jsonld)](https://github.com/dibbs-vdc/ccql/wiki/Content-Negotiation-for-Works-(.ttl,-.jsonld,-.json))
