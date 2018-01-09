@@ -27,7 +27,7 @@ Also, in the future, it would be good to implement functionality that will delet
 
 # Admin Mailer
 
-There is an AdminMailer class that is responsible for all of the emails that are currently being sent out to administrators.
+There is an AdminMailer class that is responsible for all of the emails that are currently being sent out to administrators and users by the system.
 
 https://github.com/dibbs-vdc/ccql/blob/v0.3/app/mailers/admin_mailer.rb
 
