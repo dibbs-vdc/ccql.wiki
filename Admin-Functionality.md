@@ -29,9 +29,11 @@ Also, in the future, it would be good to implement functionality that will delet
 
 There is an AdminMailer class that is responsible for all of the emails that are currently being sent out to administrators and users by the system.
 
+## Currently Functionality
+
 https://github.com/dibbs-vdc/ccql/blob/v0.3/app/mailers/admin_mailer.rb
 
-Currently, emails are sent out to the administrators in the following cases:
+Currently, emails are sent out to the administrators and users by the system in the following cases:
 * `new_user_waiting_for_approval` - After a potential user has registered, and an email is sent to that user to inform the user that approval is pending.
 * `new_user_waiting_for_approval_admin_notification` - After a potential user has registered, an email is sent out to the administrators to inform them that there is a new user awaiting approval from an administrator.
 * `new_user_approval` - After an administrator has granted approval to a pending user, an email is sent to the user to inform him/her that the registration has been approved.
