@@ -23,3 +23,4 @@ When we first started, Hyrax was on version 1.0.0.rc1. We're currently using Hyr
 * [Setting Up Your Testing Environment](https://github.com/dibbs-vdc/ccql/wiki/Testing-Environment)
 * [Rake Tasks for Massaging Fedora Data](https://github.com/dibbs-vdc/ccql/wiki/Rake-Tasks-for-Massaging-Fedora-Data)
 * [Giving Users Custom Abilities](https://github.com/dibbs-vdc/ccql/wiki/Giving-Users-Custom-Abilities)
+* [Admin Functionality](https://github.com/dibbs-vdc/ccql/wiki/Admin-Functionality)
