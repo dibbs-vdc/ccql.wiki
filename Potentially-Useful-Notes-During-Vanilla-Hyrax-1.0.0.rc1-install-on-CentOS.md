@@ -1,3 +1,3 @@
-In March/April of 2017, I was just starting to work with Hyrax. I took some notes on my installation on a CentOS machine, and I ended up using something fairly similar in my development environment going forward. I posted these notes as a gist, and I'm referencing it here. This is potentially useful for someone that wanted to know how I installed some of the prerequisites.
+Note from Janice: In March/April of 2017, I was just starting to work with Hyrax. I took some notes on my installation on a CentOS machine, and I ended up using something fairly similar in my development environment going forward. I posted these notes as a gist, and I'm referencing it here. This is potentially useful for someone that wanted to know how I installed some of the prerequisites.
 
 https://gist.github.com/jkim-ru/4244d92ec1dcbdb1cf5e2e14f9d0433a
