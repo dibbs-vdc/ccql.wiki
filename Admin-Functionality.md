@@ -39,4 +39,4 @@ Currently, emails are sent out to the administrators in the following cases:
 
 ## Shortcomings 
 
-Currently, the administrator email list is set via an environment variable. (See https://github.com/dibbs-vdc/ccql/blob/v0.3/config/admin_mailer.yml) It would be more beneficial to change this to generate an administrator email list automatically, based on different roles. However, we currently don't have different admin roles set up (future enhancement). Eventually, if we had a role specifically for approving users, it would be nice to have the admin email list generated from the users with that role. 
+Currently, the administrator email list is set via the environment variable `ADMIN_MAILER_DEFAULT_FROM`. (See https://github.com/dibbs-vdc/ccql/blob/v0.3/config/admin_mailer.yml) It would be more beneficial to change this to generate an administrator email list automatically, based on different roles. However, we currently don't have different admin roles set up (future enhancement). Eventually, if we had a role specifically for approving users, it would be nice to have the admin email list generated from the users with that role. 
