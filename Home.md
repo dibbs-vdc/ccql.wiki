@@ -5,4 +5,4 @@ Here's a [starting point](https://github.com/dibbs-vdc/ccql/wiki/About-ccql-(vs.
 Here are some set up notes:
 * [Setup Notes](https://github.com/dibbs-vdc/ccql/wiki/Setup--Notes)
 * [Setting Up Your First Admin User](https://github.com/dibbs-vdc/ccql/wiki/Setting-Up-Your-First-Admin-User)
-* [Vanilla Hyrax 1.0.0.rc1 Notes for installing on CentOS 7](https://github.com/dibbs-vdc/ccql/wiki/Potentially-Useful-Notes-During-Vanilla-Hyrax-1.0.0.rc1-install-on-CentOS)
+* [Vanilla Hyrax 1.0.0.rc1 Notes for installing on CentOS 7](https://github.com/dibbs-vdc/ccql/wiki/Potentially-Useful-Notes-for-Vanilla-Hyrax-1.0.0.rc1-install-on-CentOS)
