@@ -1,3 +1,5 @@
+This page describes how to set up the necessary environment parameters and two config files necessary for running the ccql application in development.
+
 ## ENV parameters
 
 The code currently expects some ENV parameters to be set prior to starting the application. The following snippet shows a few of them.  Feel free to create your own script. 
